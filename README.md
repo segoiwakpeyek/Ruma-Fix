@@ -41,7 +41,7 @@ Akun demo (sandi semua akun: `rawat123`):
 ### 🎬 Video Demo
 Klik gambar di bawah untuk menonton:
 
-[![Video Demo](https://img.youtube.com/vi/ID_VIDEO/hqdefault.jpg)](https://youtu.be/ID_VIDEO)
+[![Video Demo](https://youtu.be/OMmn95agG3I?si=BJhyOrLrIGjk-liv)
 
 ## Pratinjau
 
