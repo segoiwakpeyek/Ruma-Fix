@@ -1,7 +1,7 @@
 # RumahFix — Platform Home Care & Maintenance (PADECO 2026)
 
 > Marketplace dua sisi berbasis lokasi untuk layanan perawatan dan perbaikan rumah.
-> 🌐 [Live Demo](https://rumafix.vercel.app) · 🎬 [Video Demo](https://youtu.be/ID_VIDEO)
+> 🌐 [Live Demo](https://rumafix.vercel.app) · 🎬 [Video Demo](https://youtu.be/OMmn95agG3I?si=BJhyOrLrIGjk-liv)
 
 ## Daftar Isi
 - [Identitas Tim](#identitas-tim)
@@ -39,9 +39,9 @@ Akun demo (sandi semua akun: `rawat123`):
 | Mitra UMKM Baru | `bagus_clean` | Fairness Boost, komisi 0% |
 
 ### 🎬 Video Demo
-Klik gambar di bawah untuk menonton:
+Tonton video demo lengkap di YouTube: **[https://youtu.be/OMmn95agG3I](https://youtu.be/OMmn95agG3I?si=BJhyOrLrIGjk-liv)**
 
-[![Video Demo](https://youtu.be/OMmn95agG3I?si=BJhyOrLrIGjk-liv)
+[![Video Demo RumaFix](https://img.youtube.com/vi/OMmn95agG3I/hqdefault.jpg)](https://youtu.be/OMmn95agG3I?si=BJhyOrLrIGjk-liv)
 
 ## Pratinjau
 
